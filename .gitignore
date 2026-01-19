@@ -1,0 +1,20 @@
+# secrets
+.env
+*.env
+
+# virtual environments
+venv/
+.venv/
+
+# python cache / compiled
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Optional: PDFs (uncomment if you decide NOT to commit them)
+# data/raw_pdfs/
