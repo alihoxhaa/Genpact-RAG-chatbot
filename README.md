@@ -28,7 +28,7 @@ A Retrieval-Augmented Generation chatbot that answers questions based on curated
      OPENAI_API_KEY=your_actual_key_here
      ```
 
-6. Place PDF documents in the following directories:
+6. PDF documents are in the following directories:
    - `data/raw_pdfs/insurance/`
    - `data/raw_pdfs/finance/`
    - `data/raw_pdfs/supply_chain/`
@@ -49,7 +49,8 @@ A Retrieval-Augmented Generation chatbot that answers questions based on curated
 
 ## Deployment
 
-link of app: 
+following the setup, app is meant to deploy locally
+or through link: https://genpact-rag-chatbot-alihoxha.streamlit.app  
 
 ## Features
 
