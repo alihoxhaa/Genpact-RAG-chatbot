@@ -16,5 +16,8 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
+.devcontainer/
+devcontainer/
+
 # Optional: PDFs (uncomment if you decide NOT to commit them)
 # data/raw_pdfs/
